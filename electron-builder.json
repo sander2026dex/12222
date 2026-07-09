@@ -1,0 +1,38 @@
+{
+  "appId": "com.printready.pro",
+  "productName": "PrintReady Pro",
+  "copyright": "Copyright © 2026 PrintReady Pro",
+  "files": [
+    "dist/**/*",
+    "electron/**/*",
+    "package.json"
+  ],
+  "directories": {
+    "output": "dist-desktop"
+  },
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": [
+          "x64"
+        ]
+      },
+      {
+        "target": "portable",
+        "arch": [
+          "x64"
+        ]
+      }
+    ],
+    "requestedExecutionLevel": "highestAvailable"
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "PrintReady Pro",
+    "uninstallDisplayName": "PrintReady Pro - Automation Suite"
+  }
+}

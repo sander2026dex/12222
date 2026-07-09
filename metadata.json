@@ -1,0 +1,6 @@
+{
+  "name": "PrintReady Pro",
+  "description": "Professional DTF print preparation suite with CorelDRAW automation and image upscaling tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
